@@ -1,0 +1,70 @@
+{
+  "id": 286,
+  "slug": "cyberpunk_edgerunners_2",
+  "title": "Cyberpunk: Edgerunners 2",
+  "title_english": "Cyberpunk: Edgerunners 2",
+  "title_japanese": "Cyberpunk: Edgerunners 2",
+  "mal_id": 61990,
+  "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
+  "description": "",
+  "status": "PROCESSING",
+  "priority": 0,
+  "visit_count": 0,
+  "download_count": 0,
+  "is_featured": false,
+  "updated_at": "2026-12-05T09:58:43.197Z",
+  "cold_backup": [],
+  "name": "cyberpunk_edgerunners_2",
+  "episodes": [
+    {
+      "id": 3279,
+      "number": 1,
+      "title": "Episode 1"
+    },
+    {
+      "id": 3280,
+      "number": 2,
+      "title": "Episode 2"
+    },
+    {
+      "id": 3281,
+      "number": 3,
+      "title": "Episode 3"
+    },
+    {
+      "id": 3282,
+      "number": 4,
+      "title": "Episode 4"
+    },
+    {
+      "id": 3283,
+      "number": 5,
+      "title": "Episode 5"
+    },
+    {
+      "id": 3284,
+      "number": 6,
+      "title": "Episode 6"
+    },
+    {
+      "id": 3285,
+      "number": 7,
+      "title": "Episode 7"
+    },
+    {
+      "id": 3286,
+      "number": 8,
+      "title": "Episode 8"
+    },
+    {
+      "id": 3287,
+      "number": 9,
+      "title": "Episode 9"
+    },
+    {
+      "id": 3288,
+      "number": 10,
+      "title": "Episode 10"
+    }
+  ]
+}
