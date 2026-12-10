@@ -9,11 +9,12 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 3,
-  "visit_count": 89,
-  "download_count": 17,
+  "visit_count": 498,
+  "download_count": 227,
   "is_featured": true,
-  "updated_at": "2026-11-20T01:27:27.562Z",
+  "updated_at": "2026-12-10T08:28:26.007Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/Q3Mv0TVY/the-ghost-in-the-shell-bg.webp",
   "name": "the_ghost_in_the_shell",
   "episodes": [
     {
