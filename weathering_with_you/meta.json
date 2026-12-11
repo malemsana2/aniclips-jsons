@@ -9,11 +9,12 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 643,
-  "download_count": 930,
-  "is_featured": false,
-  "updated_at": "2026-07-10T15:51:07.516632",
+  "visit_count": 803,
+  "download_count": 3981,
+  "is_featured": true,
+  "updated_at": "2026-12-11T13:00:51.561Z",
   "cold_backup": [],
+  "background_url": null,
   "name": "weathering_with_you",
   "episodes": [
     {
