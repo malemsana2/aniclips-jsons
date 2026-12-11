@@ -9,11 +9,12 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 1,
-  "visit_count": 2583,
-  "download_count": 2269,
-  "is_featured": true,
-  "updated_at": "2026-06-27T02:02:49.075408",
+  "visit_count": 2889,
+  "download_count": 6626,
+  "is_featured": false,
+  "updated_at": "2026-12-11T13:00:29.057Z",
   "cold_backup": [],
+  "background_url": null,
   "name": "x_tv_",
   "episodes": [
     {
