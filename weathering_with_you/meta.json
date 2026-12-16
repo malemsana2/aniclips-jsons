@@ -9,12 +9,12 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 803,
-  "download_count": 3981,
+  "visit_count": 1224,
+  "download_count": 4648,
   "is_featured": true,
   "updated_at": "2026-12-11T13:00:51.561Z",
   "cold_backup": [],
-  "background_url": null,
+  "background_url": "https://i.ibb.co/gb6D7yWr/weathering-with-you-bg.webp",
   "name": "weathering_with_you",
   "episodes": [
     {
