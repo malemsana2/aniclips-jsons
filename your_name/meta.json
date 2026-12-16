@@ -9,11 +9,12 @@
   "description": "Your Name (Kimi no Na Wa) is a critically acclaimed 2016 anime film directed by Makoto Shinkai. It is a sci-fi, romantic fantasy about two teenagers—a rural girl and a Tokyo city boy—who mysteriously swap bodies in their sleep and must race against time and a cosmic disaster to save each other.",
   "status": "PUBLISHED",
   "priority": 2,
-  "visit_count": 2922,
-  "download_count": 16549,
+  "visit_count": 3608,
+  "download_count": 17897,
   "is_featured": false,
   "updated_at": "2026-12-07T04:09:52.920Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/YGwWLnB/your-name-bg.webp",
   "name": "your_name",
   "episodes": [
     {
