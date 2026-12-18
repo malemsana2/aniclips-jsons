@@ -1618,5 +1618,17 @@
       "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004539@main/call_of_the_night_season_2/ep_1/58390-1-1340000-1350000-ab5d10a9_hover.bin",
       "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004539@main/call_of_the_night_season_2/ep_1/58390-1-1340000-1350000-ab5d10a9.ebp"
     }
+  },
+  {
+    "id": "58390-1-1350000-1360000-9d212dbd",
+    "start": 1350000,
+    "end": 1360000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004539@main/call_of_the_night_season_2/ep_1/58390-1-1350000-1360000-9d212dbd_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004539@main/call_of_the_night_season_2/ep_1/58390-1-1350000-1360000-9d212dbd_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004539@main/call_of_the_night_season_2/ep_1/58390-1-1350000-1360000-9d212dbd_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004539@main/call_of_the_night_season_2/ep_1/58390-1-1350000-1360000-9d212dbd.ebp"
+    }
   }
 ]
