@@ -1618,5 +1618,29 @@
       "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1340000-1350000-3aeea3ab_hover.bin",
       "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1340000-1350000-3aeea3ab.ebp"
     }
+  },
+  {
+    "id": "58390-8-1350000-1360000-0ce2814c",
+    "start": 1350000,
+    "end": 1360000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1350000-1360000-0ce2814c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1350000-1360000-0ce2814c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1350000-1360000-0ce2814c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1350000-1360000-0ce2814c.ebp"
+    }
+  },
+  {
+    "id": "58390-8-1360000-1370000-d033a761",
+    "start": 1360000,
+    "end": 1370000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1360000-1370000-d033a761_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1360000-1370000-d033a761_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1360000-1370000-d033a761_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004553@main/call_of_the_night_season_2/ep_8/58390-8-1360000-1370000-d033a761.ebp"
+    }
   }
 ]
