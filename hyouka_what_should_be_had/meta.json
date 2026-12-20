@@ -9,11 +9,19 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 491,
-  "download_count": 305,
+  "visit_count": 596,
+  "download_count": 406,
   "is_featured": false,
-  "updated_at": "2026-04-23T10:59:28.350047",
+  "updated_at": "2026-04-23T05:29:28.350Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Mystery",
+    "Slice of Life"
+  ],
+  "categories": [
+    "comedy-slice-of-life"
+  ],
   "name": "hyouka_what_should_be_had",
   "episodes": [
     {
