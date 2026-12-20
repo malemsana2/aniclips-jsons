@@ -9,11 +9,17 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 1267,
-  "download_count": 2839,
+  "visit_count": 1890,
+  "download_count": 10627,
   "is_featured": false,
-  "updated_at": "2026-07-17T17:32:23.467021",
+  "updated_at": "2026-07-17T17:32:23.467Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [],
+  "categories": [
+    "romance-drama",
+    "movies-films"
+  ],
   "name": "a_silent_voice",
   "episodes": [
     {
