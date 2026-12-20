@@ -9,11 +9,22 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 4,
-  "visit_count": 16,
-  "download_count": 2,
+  "visit_count": 815,
+  "download_count": 855,
   "is_featured": true,
   "updated_at": "2026-12-02T08:53:42.184Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/MD26TRY4/your-lie-in-april-bg.webp",
+  "genres": [
+    "Drama",
+    "Music",
+    "Romance",
+    "Slice of Life"
+  ],
+  "categories": [
+    "romance-drama",
+    "comedy-slice-of-life"
+  ],
   "name": "your_lie_in_april",
   "episodes": [
     {
