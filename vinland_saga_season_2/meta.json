@@ -15,8 +15,15 @@
   "updated_at": "2026-07-06T12:41:00.538Z",
   "cold_backup": [],
   "background_url": null,
-  "genres": [],
-  "categories": [],
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+  ],
+  "categories": [
+    "action-shonen",
+    "romance-drama"
+  ],
   "name": "vinland_saga_season_2",
   "episodes": [
     {
