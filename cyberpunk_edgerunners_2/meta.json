@@ -9,11 +9,22 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 64,
-  "download_count": 36,
+  "visit_count": 886,
+  "download_count": 506,
   "is_featured": true,
   "updated_at": "2026-12-07T04:10:36.588Z",
   "cold_backup": [],
+  "background_url": "https://a.storyblok.com/f/178900/1080x1350/16bcbb101f/cyberpunk-edgerunners-2-visual-vertical.jpg/m/filters:quality(95)format(webp)",
+  "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+  ],
+  "categories": [
+    "action-shonen",
+    "romance-drama",
+    "scifi-mecha"
+  ],
   "name": "cyberpunk_edgerunners_2",
   "episodes": [
     {
