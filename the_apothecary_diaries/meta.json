@@ -9,11 +9,19 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": -1,
-  "visit_count": 1230,
-  "download_count": 3198,
+  "visit_count": 1657,
+  "download_count": 8613,
   "is_featured": false,
-  "updated_at": "2026-05-05T12:30:12.321150",
+  "updated_at": "2026-05-05T07:00:12.321Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "categories": [
+    "romance-drama"
+  ],
   "name": "the_apothecary_diaries",
   "episodes": [
     {
