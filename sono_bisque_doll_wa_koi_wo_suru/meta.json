@@ -3,17 +3,28 @@
   "slug": "sono_bisque_doll_wa_koi_wo_suru",
   "title": "My Dressup Darling",
   "title_english": "My Dress-Up Darling",
-  "title_japanese": "\u305d\u306e\u7740\u305b\u66ff\u3048\u4eba\u5f62\u306f\u604b\u3092\u3059\u308b",
+  "title_japanese": "その着せ替え人形は恋をする",
   "mal_id": 48736,
   "poster_url": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg",
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 1362,
-  "download_count": 2382,
+  "visit_count": 1750,
+  "download_count": 6023,
   "is_featured": false,
-  "updated_at": "2026-06-05T14:46:22.073988",
+  "updated_at": "2026-06-05T09:16:22.073Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+  ],
+  "categories": [
+    "romance-drama",
+    "comedy-slice-of-life"
+  ],
   "name": "sono_bisque_doll_wa_koi_wo_suru",
   "episodes": [
     {
