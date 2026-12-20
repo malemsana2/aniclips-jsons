@@ -9,12 +9,14 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 3,
-  "download_count": 0,
+  "visit_count": 82,
+  "download_count": 48,
   "is_featured": true,
   "updated_at": "2026-12-19T07:43:18.663Z",
   "cold_backup": [],
-  "background_url": null,
+  "background_url": "https://i.ibb.co/bjv1D4k4/call-of-the-night-season-2-bg.webp",
+  "genres": [],
+  "categories": [],
   "name": "call_of_the_night_season_2",
   "episodes": [
     {
