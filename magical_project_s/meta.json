@@ -9,11 +9,20 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 1,
-  "visit_count": 5088,
-  "download_count": 6014,
+  "visit_count": 6347,
+  "download_count": 19408,
   "is_featured": false,
-  "updated_at": "2026-06-21T06:15:24.768679",
+  "updated_at": "2026-06-21T06:15:24.768Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Comedy",
+    "Fantasy",
+    "Mahou Shoujo"
+  ],
+  "categories": [
+    "action-shonen"
+  ],
   "name": "magical_project_s",
   "episodes": [
     {
