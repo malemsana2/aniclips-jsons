@@ -9,11 +9,22 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 3,
-  "visit_count": 618,
-  "download_count": 988,
+  "visit_count": 939,
+  "download_count": 4410,
   "is_featured": false,
-  "updated_at": "2026-06-17T14:47:24.324627",
+  "updated_at": "2026-06-17T09:17:24.324Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Supernatural"
+  ],
+  "categories": [
+    "romance-drama",
+    "dark-horror-psychological"
+  ],
   "name": "oshi_no_ko",
   "episodes": [
     {
