@@ -9,11 +9,24 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": -1,
-  "visit_count": 2944,
-  "download_count": 4569,
+  "visit_count": 3692,
+  "download_count": 11945,
   "is_featured": false,
-  "updated_at": "2026-05-14T05:18:39.094408",
+  "updated_at": "2026-05-13T23:48:39.094Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+  ],
+  "categories": [
+    "action-shonen",
+    "romance-drama",
+    "fantasy-isekai"
+  ],
   "name": "demon_slayer_kimetsu_no_yaiba_swordsmith_village_arc",
   "episodes": [
     {
