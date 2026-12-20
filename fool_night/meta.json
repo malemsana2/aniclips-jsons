@@ -9,12 +9,23 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 3,
-  "visit_count": 571,
-  "download_count": 425,
+  "visit_count": 992,
+  "download_count": 742,
   "is_featured": true,
   "updated_at": "2026-12-14T09:50:13.234Z",
   "cold_backup": [],
-  "background_url": null,
+  "background_url": "https://sm.ign.com/ign_in/screenshot/default/fool-night_t33e.jpg",
+  "genres": [
+    "Drama",
+    "Psychological",
+    "Sci-Fi",
+    "Thriller"
+  ],
+  "categories": [
+    "romance-drama",
+    "scifi-mecha",
+    "dark-horror-psychological"
+  ],
   "name": "fool_night",
   "episodes": [
     {
