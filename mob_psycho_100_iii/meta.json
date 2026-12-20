@@ -9,11 +9,26 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": -1,
-  "visit_count": 305,
-  "download_count": 429,
+  "visit_count": 411,
+  "download_count": 740,
   "is_featured": false,
-  "updated_at": "2026-05-15T06:00:03.708501",
+  "updated_at": "2026-05-15T00:30:03.708Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Psychological",
+    "Slice of Life",
+    "Supernatural"
+  ],
+  "categories": [
+    "action-shonen",
+    "romance-drama",
+    "comedy-slice-of-life",
+    "dark-horror-psychological"
+  ],
   "name": "mob_psycho_100_iii",
   "episodes": [
     {
