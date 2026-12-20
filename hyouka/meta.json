@@ -9,12 +9,21 @@
   "description": "An anime from 2011 looks like it came from future,",
   "status": "PUBLISHED",
   "priority": -1,
-  "visit_count": 1157,
-  "download_count": 4531,
+  "visit_count": 1208,
+  "download_count": 4641,
   "is_featured": false,
-  "updated_at": "2026-08-10T10:59:48.357Z",
+  "updated_at": "2026-08-10T05:29:48.357Z",
   "cold_backup": [],
   "background_url": "https://i.ibb.co/XZ58sZ4X/hyouka-bg.webp",
+  "genres": [
+    "Mystery",
+    "Romance",
+    "Slice of Life"
+  ],
+  "categories": [
+    "romance-drama",
+    "comedy-slice-of-life"
+  ],
   "name": "hyouka",
   "episodes": [
     {
