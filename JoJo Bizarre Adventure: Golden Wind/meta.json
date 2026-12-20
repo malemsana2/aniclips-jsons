@@ -1,5 +1,5 @@
 {
-  "id": 287,
+  "id": 291,
   "slug": "JoJo Bizarre Adventure: Golden Wind",
   "title": "JoJo Bizarre Adventure: Golden Wind",
   "title_english": null,
@@ -9,11 +9,26 @@
   "description": "",
   "status": null,
   "priority": 0,
-  "visit_count": 0,
+  "visit_count": 6,
   "download_count": 0,
   "is_featured": false,
-  "updated_at": "2026-12-06T09:26:20.980Z",
+  "updated_at": "2026-12-06T09:28:34.185Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Psychological",
+    "Romance"
+  ],
+  "categories": [
+    "action-shonen",
+    "romance-drama",
+    "fantasy-isekai",
+    "dark-horror-psychological"
+  ],
   "name": "JoJo Bizarre Adventure: Golden Wind",
   "episodes": []
 }
