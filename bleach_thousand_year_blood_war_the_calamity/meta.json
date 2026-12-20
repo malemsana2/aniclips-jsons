@@ -9,11 +9,20 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 4,
-  "visit_count": 7,
-  "download_count": 11,
+  "visit_count": 2105,
+  "download_count": 2486,
   "is_featured": true,
   "updated_at": "2026-11-23T12:26:52.781Z",
   "cold_backup": [],
+  "background_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOJ63uSYmUv23fsgDkmutH9r8mpMcgM_mbsn3X5nw8TxBffPpKw783GZw&s=10",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Supernatural"
+  ],
+  "categories": [
+    "action-shonen"
+  ],
   "name": "bleach_thousand_year_blood_war_the_calamity",
   "episodes": [
     {
