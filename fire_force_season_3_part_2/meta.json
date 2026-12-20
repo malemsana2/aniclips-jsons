@@ -9,11 +9,23 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": -1,
-  "visit_count": 325,
-  "download_count": 261,
+  "visit_count": 471,
+  "download_count": 955,
   "is_featured": false,
-  "updated_at": "2026-06-29T12:40:26.429514",
+  "updated_at": "2026-06-29T07:10:26.429Z",
   "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi",
+    "Supernatural"
+  ],
+  "categories": [
+    "action-shonen",
+    "romance-drama",
+    "scifi-mecha"
+  ],
   "name": "fire_force_season_3_part_2",
   "episodes": [
     {
