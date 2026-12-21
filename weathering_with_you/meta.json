@@ -9,12 +9,24 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 1224,
-  "download_count": 4648,
-  "is_featured": true,
+  "visit_count": 1555,
+  "download_count": 5111,
+  "is_featured": false,
   "updated_at": "2026-12-11T13:00:51.561Z",
   "cold_backup": [],
   "background_url": "https://i.ibb.co/gb6D7yWr/weathering-with-you-bg.webp",
+  "genres": [
+    "Drama",
+    "Romance",
+    "Slice of Life",
+    "Supernatural"
+  ],
+  "categories": [
+    "romance-drama",
+    "comedy-slice-of-life",
+    "fantasy-isekai",
+    "movies-films"
+  ],
   "name": "weathering_with_you",
   "episodes": [
     {
