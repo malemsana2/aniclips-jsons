@@ -1834,5 +1834,17 @@
       "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004584@main/vinland_saga_season_2/ep_13/49387-13-1520000-1530000-79c91f15_hover.bin",
       "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004584@main/vinland_saga_season_2/ep_13/49387-13-1520000-1530000-79c91f15.ebp"
     }
+  },
+  {
+    "id": "49387-13-1530000-1540000-86de4971",
+    "start": 1530000,
+    "end": 1540000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004584@main/vinland_saga_season_2/ep_13/49387-13-1530000-1540000-86de4971_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004584@main/vinland_saga_season_2/ep_13/49387-13-1530000-1540000-86de4971_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004584@main/vinland_saga_season_2/ep_13/49387-13-1530000-1540000-86de4971_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004584@main/vinland_saga_season_2/ep_13/49387-13-1530000-1540000-86de4971.ebp"
+    }
   }
 ]
