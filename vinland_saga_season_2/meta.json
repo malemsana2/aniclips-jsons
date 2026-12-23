@@ -14,7 +14,7 @@
   "is_featured": false,
   "updated_at": "2026-12-23T01:10:58.096Z",
   "cold_backup": [],
-  "background_url": null,
+  "background_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
   "genres": [
     "Action",
     "Adventure",
@@ -22,7 +22,7 @@
   ],
   "categories": [
     "action-shonen",
-    "romance-drama"
+    "dark-horror-psychological"
   ],
   "name": "vinland_saga_season_2",
   "episodes": [
