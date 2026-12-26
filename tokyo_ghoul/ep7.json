@@ -1,1 +1,1622 @@
-[]
+[
+  {
+    "id": "22319-7-0-10000-fb10d288",
+    "start": 0,
+    "end": 10000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-0-10000-fb10d288_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-0-10000-fb10d288_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-0-10000-fb10d288_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-0-10000-fb10d288.ebp"
+    }
+  },
+  {
+    "id": "22319-7-10000-20000-c70faf03",
+    "start": 10000,
+    "end": 20000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-10000-20000-c70faf03_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-10000-20000-c70faf03_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-10000-20000-c70faf03_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-10000-20000-c70faf03.ebp"
+    }
+  },
+  {
+    "id": "22319-7-20000-30000-a076f0be",
+    "start": 20000,
+    "end": 30000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-20000-30000-a076f0be_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-20000-30000-a076f0be_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-20000-30000-a076f0be_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-20000-30000-a076f0be.ebp"
+    }
+  },
+  {
+    "id": "22319-7-30000-40000-1403b5d3",
+    "start": 30000,
+    "end": 40000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-30000-40000-1403b5d3_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-30000-40000-1403b5d3_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-30000-40000-1403b5d3_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-30000-40000-1403b5d3.ebp"
+    }
+  },
+  {
+    "id": "22319-7-40000-50000-99a759d4",
+    "start": 40000,
+    "end": 50000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-40000-50000-99a759d4_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-40000-50000-99a759d4_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-40000-50000-99a759d4_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-40000-50000-99a759d4.ebp"
+    }
+  },
+  {
+    "id": "22319-7-50000-60000-ab95ffd9",
+    "start": 50000,
+    "end": 60000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-50000-60000-ab95ffd9_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-50000-60000-ab95ffd9_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-50000-60000-ab95ffd9_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-50000-60000-ab95ffd9.ebp"
+    }
+  },
+  {
+    "id": "22319-7-60000-70000-39752a15",
+    "start": 60000,
+    "end": 70000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-60000-70000-39752a15_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-60000-70000-39752a15_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-60000-70000-39752a15_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-60000-70000-39752a15.ebp"
+    }
+  },
+  {
+    "id": "22319-7-70000-80000-453155ba",
+    "start": 70000,
+    "end": 80000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-70000-80000-453155ba_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-70000-80000-453155ba_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-70000-80000-453155ba_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-70000-80000-453155ba.ebp"
+    }
+  },
+  {
+    "id": "22319-7-80000-90000-e29d4cad",
+    "start": 80000,
+    "end": 90000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-80000-90000-e29d4cad_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-80000-90000-e29d4cad_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-80000-90000-e29d4cad_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-80000-90000-e29d4cad.ebp"
+    }
+  },
+  {
+    "id": "22319-7-90000-100000-40d6698e",
+    "start": 90000,
+    "end": 100000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-90000-100000-40d6698e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-90000-100000-40d6698e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-90000-100000-40d6698e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-90000-100000-40d6698e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-100000-110000-13b1deeb",
+    "start": 100000,
+    "end": 110000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-100000-110000-13b1deeb_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-100000-110000-13b1deeb_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-100000-110000-13b1deeb_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-100000-110000-13b1deeb.ebp"
+    }
+  },
+  {
+    "id": "22319-7-110000-120000-345dc354",
+    "start": 110000,
+    "end": 120000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-110000-120000-345dc354_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-110000-120000-345dc354_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-110000-120000-345dc354_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-110000-120000-345dc354.ebp"
+    }
+  },
+  {
+    "id": "22319-7-120000-130000-f20a1911",
+    "start": 120000,
+    "end": 130000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-120000-130000-f20a1911_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-120000-130000-f20a1911_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-120000-130000-f20a1911_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-120000-130000-f20a1911.ebp"
+    }
+  },
+  {
+    "id": "22319-7-130000-140000-5382637a",
+    "start": 130000,
+    "end": 140000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-130000-140000-5382637a_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-130000-140000-5382637a_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-130000-140000-5382637a_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-130000-140000-5382637a.ebp"
+    }
+  },
+  {
+    "id": "22319-7-140000-150000-da6f08db",
+    "start": 140000,
+    "end": 150000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-140000-150000-da6f08db_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-140000-150000-da6f08db_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-140000-150000-da6f08db_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-140000-150000-da6f08db.ebp"
+    }
+  },
+  {
+    "id": "22319-7-150000-160000-91a23257",
+    "start": 150000,
+    "end": 160000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-150000-160000-91a23257_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-150000-160000-91a23257_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-150000-160000-91a23257_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-150000-160000-91a23257.ebp"
+    }
+  },
+  {
+    "id": "22319-7-160000-170000-74c7ae12",
+    "start": 160000,
+    "end": 170000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-160000-170000-74c7ae12_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-160000-170000-74c7ae12_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-160000-170000-74c7ae12_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-160000-170000-74c7ae12.ebp"
+    }
+  },
+  {
+    "id": "22319-7-170000-180000-198251b9",
+    "start": 170000,
+    "end": 180000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-170000-180000-198251b9_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-170000-180000-198251b9_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-170000-180000-198251b9_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-170000-180000-198251b9.ebp"
+    }
+  },
+  {
+    "id": "22319-7-180000-190000-777bbacc",
+    "start": 180000,
+    "end": 190000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-180000-190000-777bbacc_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-180000-190000-777bbacc_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-180000-190000-777bbacc_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-180000-190000-777bbacc.ebp"
+    }
+  },
+  {
+    "id": "22319-7-190000-200000-ad5086ee",
+    "start": 190000,
+    "end": 200000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-190000-200000-ad5086ee_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-190000-200000-ad5086ee_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-190000-200000-ad5086ee_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-190000-200000-ad5086ee.ebp"
+    }
+  },
+  {
+    "id": "22319-7-200000-210000-12607eb0",
+    "start": 200000,
+    "end": 210000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-200000-210000-12607eb0_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-200000-210000-12607eb0_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-200000-210000-12607eb0_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-200000-210000-12607eb0.ebp"
+    }
+  },
+  {
+    "id": "22319-7-210000-220000-0c605114",
+    "start": 210000,
+    "end": 220000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-210000-220000-0c605114_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-210000-220000-0c605114_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-210000-220000-0c605114_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-210000-220000-0c605114.ebp"
+    }
+  },
+  {
+    "id": "22319-7-220000-230000-cc5eaa34",
+    "start": 220000,
+    "end": 230000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-220000-230000-cc5eaa34_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-220000-230000-cc5eaa34_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-220000-230000-cc5eaa34_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-220000-230000-cc5eaa34.ebp"
+    }
+  },
+  {
+    "id": "22319-7-230000-240000-edb159d3",
+    "start": 230000,
+    "end": 240000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-230000-240000-edb159d3_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-230000-240000-edb159d3_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-230000-240000-edb159d3_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-230000-240000-edb159d3.ebp"
+    }
+  },
+  {
+    "id": "22319-7-240000-250000-2a754027",
+    "start": 240000,
+    "end": 250000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-240000-250000-2a754027_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-240000-250000-2a754027_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-240000-250000-2a754027_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-240000-250000-2a754027.ebp"
+    }
+  },
+  {
+    "id": "22319-7-250000-260000-2f69634e",
+    "start": 250000,
+    "end": 260000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-250000-260000-2f69634e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-250000-260000-2f69634e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-250000-260000-2f69634e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-250000-260000-2f69634e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-260000-270000-cc52ae7b",
+    "start": 260000,
+    "end": 270000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-260000-270000-cc52ae7b_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-260000-270000-cc52ae7b_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-260000-270000-cc52ae7b_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-260000-270000-cc52ae7b.ebp"
+    }
+  },
+  {
+    "id": "22319-7-270000-280000-116b9034",
+    "start": 270000,
+    "end": 280000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-270000-280000-116b9034_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-270000-280000-116b9034_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-270000-280000-116b9034_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-270000-280000-116b9034.ebp"
+    }
+  },
+  {
+    "id": "22319-7-280000-290000-8afe9eb9",
+    "start": 280000,
+    "end": 290000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-280000-290000-8afe9eb9_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-280000-290000-8afe9eb9_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-280000-290000-8afe9eb9_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-280000-290000-8afe9eb9.ebp"
+    }
+  },
+  {
+    "id": "22319-7-290000-300000-11d8dfdf",
+    "start": 290000,
+    "end": 300000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-290000-300000-11d8dfdf_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-290000-300000-11d8dfdf_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-290000-300000-11d8dfdf_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-290000-300000-11d8dfdf.ebp"
+    }
+  },
+  {
+    "id": "22319-7-300000-310000-58f89122",
+    "start": 300000,
+    "end": 310000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-300000-310000-58f89122_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-300000-310000-58f89122_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-300000-310000-58f89122_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-300000-310000-58f89122.ebp"
+    }
+  },
+  {
+    "id": "22319-7-310000-320000-b2c9f1a0",
+    "start": 310000,
+    "end": 320000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-310000-320000-b2c9f1a0_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-310000-320000-b2c9f1a0_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-310000-320000-b2c9f1a0_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-310000-320000-b2c9f1a0.ebp"
+    }
+  },
+  {
+    "id": "22319-7-320000-330000-17b6c154",
+    "start": 320000,
+    "end": 330000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-320000-330000-17b6c154_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-320000-330000-17b6c154_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-320000-330000-17b6c154_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-320000-330000-17b6c154.ebp"
+    }
+  },
+  {
+    "id": "22319-7-330000-340000-a93c74ca",
+    "start": 330000,
+    "end": 340000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-330000-340000-a93c74ca_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-330000-340000-a93c74ca_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-330000-340000-a93c74ca_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-330000-340000-a93c74ca.ebp"
+    }
+  },
+  {
+    "id": "22319-7-340000-350000-e24ed9f6",
+    "start": 340000,
+    "end": 350000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-340000-350000-e24ed9f6_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-340000-350000-e24ed9f6_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-340000-350000-e24ed9f6_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-340000-350000-e24ed9f6.ebp"
+    }
+  },
+  {
+    "id": "22319-7-350000-360000-f61dbd43",
+    "start": 350000,
+    "end": 360000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-350000-360000-f61dbd43_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-350000-360000-f61dbd43_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-350000-360000-f61dbd43_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-350000-360000-f61dbd43.ebp"
+    }
+  },
+  {
+    "id": "22319-7-360000-370000-62d0503f",
+    "start": 360000,
+    "end": 370000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-360000-370000-62d0503f_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-360000-370000-62d0503f_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-360000-370000-62d0503f_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-360000-370000-62d0503f.ebp"
+    }
+  },
+  {
+    "id": "22319-7-370000-380000-6cb9f902",
+    "start": 370000,
+    "end": 380000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-370000-380000-6cb9f902_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-370000-380000-6cb9f902_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-370000-380000-6cb9f902_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-370000-380000-6cb9f902.ebp"
+    }
+  },
+  {
+    "id": "22319-7-380000-390000-7a10871c",
+    "start": 380000,
+    "end": 390000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-380000-390000-7a10871c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-380000-390000-7a10871c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-380000-390000-7a10871c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-380000-390000-7a10871c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-390000-400000-8687e17b",
+    "start": 390000,
+    "end": 400000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-390000-400000-8687e17b_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-390000-400000-8687e17b_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-390000-400000-8687e17b_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-390000-400000-8687e17b.ebp"
+    }
+  },
+  {
+    "id": "22319-7-400000-410000-fc2db860",
+    "start": 400000,
+    "end": 410000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-400000-410000-fc2db860_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-400000-410000-fc2db860_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-400000-410000-fc2db860_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-400000-410000-fc2db860.ebp"
+    }
+  },
+  {
+    "id": "22319-7-410000-420000-f69cdb52",
+    "start": 410000,
+    "end": 420000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-410000-420000-f69cdb52_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-410000-420000-f69cdb52_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-410000-420000-f69cdb52_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-410000-420000-f69cdb52.ebp"
+    }
+  },
+  {
+    "id": "22319-7-420000-430000-9c9ad65a",
+    "start": 420000,
+    "end": 430000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-420000-430000-9c9ad65a_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-420000-430000-9c9ad65a_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-420000-430000-9c9ad65a_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-420000-430000-9c9ad65a.ebp"
+    }
+  },
+  {
+    "id": "22319-7-430000-440000-e6318c02",
+    "start": 430000,
+    "end": 440000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-430000-440000-e6318c02_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-430000-440000-e6318c02_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-430000-440000-e6318c02_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-430000-440000-e6318c02.ebp"
+    }
+  },
+  {
+    "id": "22319-7-440000-450000-482e981e",
+    "start": 440000,
+    "end": 450000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-440000-450000-482e981e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-440000-450000-482e981e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-440000-450000-482e981e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-440000-450000-482e981e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-450000-460000-d57784de",
+    "start": 450000,
+    "end": 460000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-450000-460000-d57784de_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-450000-460000-d57784de_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-450000-460000-d57784de_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-450000-460000-d57784de.ebp"
+    }
+  },
+  {
+    "id": "22319-7-460000-470000-b01ba97c",
+    "start": 460000,
+    "end": 470000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-460000-470000-b01ba97c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-460000-470000-b01ba97c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-460000-470000-b01ba97c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-460000-470000-b01ba97c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-470000-480000-e767fe13",
+    "start": 470000,
+    "end": 480000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-470000-480000-e767fe13_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-470000-480000-e767fe13_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-470000-480000-e767fe13_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-470000-480000-e767fe13.ebp"
+    }
+  },
+  {
+    "id": "22319-7-480000-490000-1be7a98c",
+    "start": 480000,
+    "end": 490000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-480000-490000-1be7a98c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-480000-490000-1be7a98c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-480000-490000-1be7a98c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-480000-490000-1be7a98c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-490000-500000-c79d9433",
+    "start": 490000,
+    "end": 500000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-490000-500000-c79d9433_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-490000-500000-c79d9433_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-490000-500000-c79d9433_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-490000-500000-c79d9433.ebp"
+    }
+  },
+  {
+    "id": "22319-7-500000-510000-24b4c689",
+    "start": 500000,
+    "end": 510000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-500000-510000-24b4c689_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-500000-510000-24b4c689_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-500000-510000-24b4c689_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-500000-510000-24b4c689.ebp"
+    }
+  },
+  {
+    "id": "22319-7-510000-520000-12addf10",
+    "start": 510000,
+    "end": 520000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-510000-520000-12addf10_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-510000-520000-12addf10_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-510000-520000-12addf10_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-510000-520000-12addf10.ebp"
+    }
+  },
+  {
+    "id": "22319-7-520000-530000-3dfffdf8",
+    "start": 520000,
+    "end": 530000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-520000-530000-3dfffdf8_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-520000-530000-3dfffdf8_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-520000-530000-3dfffdf8_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-520000-530000-3dfffdf8.ebp"
+    }
+  },
+  {
+    "id": "22319-7-530000-540000-58b37fcc",
+    "start": 530000,
+    "end": 540000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-530000-540000-58b37fcc_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-530000-540000-58b37fcc_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-530000-540000-58b37fcc_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-530000-540000-58b37fcc.ebp"
+    }
+  },
+  {
+    "id": "22319-7-540000-550000-63d66a19",
+    "start": 540000,
+    "end": 550000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-540000-550000-63d66a19_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-540000-550000-63d66a19_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-540000-550000-63d66a19_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-540000-550000-63d66a19.ebp"
+    }
+  },
+  {
+    "id": "22319-7-550000-560000-f5471e02",
+    "start": 550000,
+    "end": 560000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-550000-560000-f5471e02_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-550000-560000-f5471e02_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-550000-560000-f5471e02_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-550000-560000-f5471e02.ebp"
+    }
+  },
+  {
+    "id": "22319-7-560000-570000-e9ea7d2c",
+    "start": 560000,
+    "end": 570000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-560000-570000-e9ea7d2c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-560000-570000-e9ea7d2c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-560000-570000-e9ea7d2c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-560000-570000-e9ea7d2c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-570000-580000-9f99fc0c",
+    "start": 570000,
+    "end": 580000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-570000-580000-9f99fc0c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-570000-580000-9f99fc0c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-570000-580000-9f99fc0c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-570000-580000-9f99fc0c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-580000-590000-8f41d2df",
+    "start": 580000,
+    "end": 590000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-580000-590000-8f41d2df_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-580000-590000-8f41d2df_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-580000-590000-8f41d2df_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-580000-590000-8f41d2df.ebp"
+    }
+  },
+  {
+    "id": "22319-7-590000-600000-4f78d7e4",
+    "start": 590000,
+    "end": 600000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-590000-600000-4f78d7e4_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-590000-600000-4f78d7e4_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-590000-600000-4f78d7e4_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-590000-600000-4f78d7e4.ebp"
+    }
+  },
+  {
+    "id": "22319-7-600000-610000-e201ca2e",
+    "start": 600000,
+    "end": 610000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-600000-610000-e201ca2e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-600000-610000-e201ca2e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-600000-610000-e201ca2e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-600000-610000-e201ca2e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-610000-620000-48addaf0",
+    "start": 610000,
+    "end": 620000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-610000-620000-48addaf0_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-610000-620000-48addaf0_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-610000-620000-48addaf0_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-610000-620000-48addaf0.ebp"
+    }
+  },
+  {
+    "id": "22319-7-620000-630000-bf5f8f3c",
+    "start": 620000,
+    "end": 630000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-620000-630000-bf5f8f3c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-620000-630000-bf5f8f3c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-620000-630000-bf5f8f3c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-620000-630000-bf5f8f3c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-630000-640000-4c6614a8",
+    "start": 630000,
+    "end": 640000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-630000-640000-4c6614a8_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-630000-640000-4c6614a8_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-630000-640000-4c6614a8_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-630000-640000-4c6614a8.ebp"
+    }
+  },
+  {
+    "id": "22319-7-640000-650000-957e9ce5",
+    "start": 640000,
+    "end": 650000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-640000-650000-957e9ce5_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-640000-650000-957e9ce5_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-640000-650000-957e9ce5_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-640000-650000-957e9ce5.ebp"
+    }
+  },
+  {
+    "id": "22319-7-650000-660000-f21f85eb",
+    "start": 650000,
+    "end": 660000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-650000-660000-f21f85eb_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-650000-660000-f21f85eb_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-650000-660000-f21f85eb_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-650000-660000-f21f85eb.ebp"
+    }
+  },
+  {
+    "id": "22319-7-660000-670000-affa0f1e",
+    "start": 660000,
+    "end": 670000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-660000-670000-affa0f1e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-660000-670000-affa0f1e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-660000-670000-affa0f1e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-660000-670000-affa0f1e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-670000-680000-e01a9600",
+    "start": 670000,
+    "end": 680000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-670000-680000-e01a9600_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-670000-680000-e01a9600_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-670000-680000-e01a9600_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-670000-680000-e01a9600.ebp"
+    }
+  },
+  {
+    "id": "22319-7-680000-690000-63aa69ff",
+    "start": 680000,
+    "end": 690000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-680000-690000-63aa69ff_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-680000-690000-63aa69ff_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-680000-690000-63aa69ff_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-680000-690000-63aa69ff.ebp"
+    }
+  },
+  {
+    "id": "22319-7-690000-700000-b8efde4e",
+    "start": 690000,
+    "end": 700000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-690000-700000-b8efde4e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-690000-700000-b8efde4e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-690000-700000-b8efde4e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-690000-700000-b8efde4e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-700000-710000-82d66008",
+    "start": 700000,
+    "end": 710000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-700000-710000-82d66008_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-700000-710000-82d66008_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-700000-710000-82d66008_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-700000-710000-82d66008.ebp"
+    }
+  },
+  {
+    "id": "22319-7-710000-720000-05ae632e",
+    "start": 710000,
+    "end": 720000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-710000-720000-05ae632e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-710000-720000-05ae632e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-710000-720000-05ae632e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-710000-720000-05ae632e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-720000-730000-62cd2e05",
+    "start": 720000,
+    "end": 730000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-720000-730000-62cd2e05_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-720000-730000-62cd2e05_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-720000-730000-62cd2e05_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-720000-730000-62cd2e05.ebp"
+    }
+  },
+  {
+    "id": "22319-7-730000-740000-26f34d4b",
+    "start": 730000,
+    "end": 740000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-730000-740000-26f34d4b_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-730000-740000-26f34d4b_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-730000-740000-26f34d4b_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-730000-740000-26f34d4b.ebp"
+    }
+  },
+  {
+    "id": "22319-7-740000-750000-c0a51794",
+    "start": 740000,
+    "end": 750000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-740000-750000-c0a51794_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-740000-750000-c0a51794_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-740000-750000-c0a51794_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-740000-750000-c0a51794.ebp"
+    }
+  },
+  {
+    "id": "22319-7-750000-760000-a33257c1",
+    "start": 750000,
+    "end": 760000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-750000-760000-a33257c1_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-750000-760000-a33257c1_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-750000-760000-a33257c1_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-750000-760000-a33257c1.ebp"
+    }
+  },
+  {
+    "id": "22319-7-760000-770000-0f738df5",
+    "start": 760000,
+    "end": 770000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-760000-770000-0f738df5_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-760000-770000-0f738df5_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-760000-770000-0f738df5_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-760000-770000-0f738df5.ebp"
+    }
+  },
+  {
+    "id": "22319-7-770000-780000-66358506",
+    "start": 770000,
+    "end": 780000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-770000-780000-66358506_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-770000-780000-66358506_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-770000-780000-66358506_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-770000-780000-66358506.ebp"
+    }
+  },
+  {
+    "id": "22319-7-780000-790000-9bef1ecd",
+    "start": 780000,
+    "end": 790000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-780000-790000-9bef1ecd_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-780000-790000-9bef1ecd_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-780000-790000-9bef1ecd_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-780000-790000-9bef1ecd.ebp"
+    }
+  },
+  {
+    "id": "22319-7-790000-800000-1dbc9090",
+    "start": 790000,
+    "end": 800000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-790000-800000-1dbc9090_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-790000-800000-1dbc9090_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-790000-800000-1dbc9090_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-790000-800000-1dbc9090.ebp"
+    }
+  },
+  {
+    "id": "22319-7-800000-810000-e6473b1e",
+    "start": 800000,
+    "end": 810000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-800000-810000-e6473b1e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-800000-810000-e6473b1e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-800000-810000-e6473b1e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-800000-810000-e6473b1e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-810000-820000-1bd8df5c",
+    "start": 810000,
+    "end": 820000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-810000-820000-1bd8df5c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-810000-820000-1bd8df5c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-810000-820000-1bd8df5c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-810000-820000-1bd8df5c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-820000-830000-240d5a3d",
+    "start": 820000,
+    "end": 830000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-820000-830000-240d5a3d_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-820000-830000-240d5a3d_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-820000-830000-240d5a3d_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-820000-830000-240d5a3d.ebp"
+    }
+  },
+  {
+    "id": "22319-7-830000-840000-6dc35a2e",
+    "start": 830000,
+    "end": 840000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-830000-840000-6dc35a2e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-830000-840000-6dc35a2e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-830000-840000-6dc35a2e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-830000-840000-6dc35a2e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-840000-850000-85dd1ddd",
+    "start": 840000,
+    "end": 850000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-840000-850000-85dd1ddd_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-840000-850000-85dd1ddd_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-840000-850000-85dd1ddd_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-840000-850000-85dd1ddd.ebp"
+    }
+  },
+  {
+    "id": "22319-7-850000-860000-7f54c3b9",
+    "start": 850000,
+    "end": 860000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-850000-860000-7f54c3b9_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-850000-860000-7f54c3b9_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-850000-860000-7f54c3b9_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-850000-860000-7f54c3b9.ebp"
+    }
+  },
+  {
+    "id": "22319-7-860000-870000-5ff4d85e",
+    "start": 860000,
+    "end": 870000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-860000-870000-5ff4d85e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-860000-870000-5ff4d85e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-860000-870000-5ff4d85e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-860000-870000-5ff4d85e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-870000-880000-68e89422",
+    "start": 870000,
+    "end": 880000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-870000-880000-68e89422_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-870000-880000-68e89422_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-870000-880000-68e89422_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-870000-880000-68e89422.ebp"
+    }
+  },
+  {
+    "id": "22319-7-880000-890000-d16398da",
+    "start": 880000,
+    "end": 890000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-880000-890000-d16398da_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-880000-890000-d16398da_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-880000-890000-d16398da_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-880000-890000-d16398da.ebp"
+    }
+  },
+  {
+    "id": "22319-7-890000-900000-27df9052",
+    "start": 890000,
+    "end": 900000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-890000-900000-27df9052_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-890000-900000-27df9052_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-890000-900000-27df9052_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-890000-900000-27df9052.ebp"
+    }
+  },
+  {
+    "id": "22319-7-900000-910000-af1ddd7c",
+    "start": 900000,
+    "end": 910000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-900000-910000-af1ddd7c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-900000-910000-af1ddd7c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-900000-910000-af1ddd7c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-900000-910000-af1ddd7c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-910000-920000-5e69fbdd",
+    "start": 910000,
+    "end": 920000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-910000-920000-5e69fbdd_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-910000-920000-5e69fbdd_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-910000-920000-5e69fbdd_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-910000-920000-5e69fbdd.ebp"
+    }
+  },
+  {
+    "id": "22319-7-920000-930000-ae12d219",
+    "start": 920000,
+    "end": 930000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-920000-930000-ae12d219_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-920000-930000-ae12d219_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-920000-930000-ae12d219_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-920000-930000-ae12d219.ebp"
+    }
+  },
+  {
+    "id": "22319-7-930000-940000-8e75d79a",
+    "start": 930000,
+    "end": 940000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-930000-940000-8e75d79a_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-930000-940000-8e75d79a_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-930000-940000-8e75d79a_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-930000-940000-8e75d79a.ebp"
+    }
+  },
+  {
+    "id": "22319-7-940000-950000-1736f0b8",
+    "start": 940000,
+    "end": 950000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-940000-950000-1736f0b8_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-940000-950000-1736f0b8_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-940000-950000-1736f0b8_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-940000-950000-1736f0b8.ebp"
+    }
+  },
+  {
+    "id": "22319-7-950000-960000-4fe47428",
+    "start": 950000,
+    "end": 960000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-950000-960000-4fe47428_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-950000-960000-4fe47428_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-950000-960000-4fe47428_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-950000-960000-4fe47428.ebp"
+    }
+  },
+  {
+    "id": "22319-7-960000-970000-2b4d9627",
+    "start": 960000,
+    "end": 970000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-960000-970000-2b4d9627_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-960000-970000-2b4d9627_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-960000-970000-2b4d9627_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-960000-970000-2b4d9627.ebp"
+    }
+  },
+  {
+    "id": "22319-7-970000-980000-08f3f93b",
+    "start": 970000,
+    "end": 980000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-970000-980000-08f3f93b_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-970000-980000-08f3f93b_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-970000-980000-08f3f93b_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-970000-980000-08f3f93b.ebp"
+    }
+  },
+  {
+    "id": "22319-7-980000-990000-ddf4c859",
+    "start": 980000,
+    "end": 990000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-980000-990000-ddf4c859_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-980000-990000-ddf4c859_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-980000-990000-ddf4c859_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-980000-990000-ddf4c859.ebp"
+    }
+  },
+  {
+    "id": "22319-7-990000-1000000-0fa05195",
+    "start": 990000,
+    "end": 1000000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-990000-1000000-0fa05195_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-990000-1000000-0fa05195_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-990000-1000000-0fa05195_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-990000-1000000-0fa05195.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1000000-1010000-2d02c466",
+    "start": 1000000,
+    "end": 1010000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1000000-1010000-2d02c466_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1000000-1010000-2d02c466_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1000000-1010000-2d02c466_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1000000-1010000-2d02c466.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1010000-1020000-12f8eeb2",
+    "start": 1010000,
+    "end": 1020000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1010000-1020000-12f8eeb2_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1010000-1020000-12f8eeb2_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1010000-1020000-12f8eeb2_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1010000-1020000-12f8eeb2.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1020000-1030000-ed324316",
+    "start": 1020000,
+    "end": 1030000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1020000-1030000-ed324316_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1020000-1030000-ed324316_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1020000-1030000-ed324316_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1020000-1030000-ed324316.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1030000-1040000-3fced13f",
+    "start": 1030000,
+    "end": 1040000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1030000-1040000-3fced13f_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1030000-1040000-3fced13f_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1030000-1040000-3fced13f_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1030000-1040000-3fced13f.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1040000-1050000-9827c324",
+    "start": 1040000,
+    "end": 1050000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1040000-1050000-9827c324_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1040000-1050000-9827c324_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1040000-1050000-9827c324_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1040000-1050000-9827c324.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1050000-1060000-51006adb",
+    "start": 1050000,
+    "end": 1060000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1050000-1060000-51006adb_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1050000-1060000-51006adb_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1050000-1060000-51006adb_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1050000-1060000-51006adb.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1060000-1070000-da935f07",
+    "start": 1060000,
+    "end": 1070000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1060000-1070000-da935f07_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1060000-1070000-da935f07_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1060000-1070000-da935f07_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1060000-1070000-da935f07.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1070000-1080000-53073f5d",
+    "start": 1070000,
+    "end": 1080000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1070000-1080000-53073f5d_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1070000-1080000-53073f5d_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1070000-1080000-53073f5d_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004619@main/tokyo_ghoul/ep_7/22319-7-1070000-1080000-53073f5d.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1080000-1090000-b2767911",
+    "start": 1080000,
+    "end": 1090000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1080000-1090000-b2767911_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1080000-1090000-b2767911_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1080000-1090000-b2767911_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1080000-1090000-b2767911.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1090000-1100000-9a8835cf",
+    "start": 1090000,
+    "end": 1100000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1090000-1100000-9a8835cf_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1090000-1100000-9a8835cf_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1090000-1100000-9a8835cf_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1090000-1100000-9a8835cf.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1100000-1110000-4dc25b12",
+    "start": 1100000,
+    "end": 1110000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1100000-1110000-4dc25b12_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1100000-1110000-4dc25b12_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1100000-1110000-4dc25b12_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1100000-1110000-4dc25b12.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1110000-1120000-a3c8b4a2",
+    "start": 1110000,
+    "end": 1120000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1110000-1120000-a3c8b4a2_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1110000-1120000-a3c8b4a2_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1110000-1120000-a3c8b4a2_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1110000-1120000-a3c8b4a2.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1120000-1130000-8e780ac3",
+    "start": 1120000,
+    "end": 1130000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1120000-1130000-8e780ac3_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1120000-1130000-8e780ac3_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1120000-1130000-8e780ac3_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1120000-1130000-8e780ac3.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1130000-1140000-069e14fd",
+    "start": 1130000,
+    "end": 1140000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1130000-1140000-069e14fd_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1130000-1140000-069e14fd_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1130000-1140000-069e14fd_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1130000-1140000-069e14fd.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1140000-1150000-0a110024",
+    "start": 1140000,
+    "end": 1150000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1140000-1150000-0a110024_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1140000-1150000-0a110024_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1140000-1150000-0a110024_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1140000-1150000-0a110024.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1150000-1160000-ac764912",
+    "start": 1150000,
+    "end": 1160000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1150000-1160000-ac764912_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1150000-1160000-ac764912_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1150000-1160000-ac764912_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1150000-1160000-ac764912.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1160000-1170000-347f8349",
+    "start": 1160000,
+    "end": 1170000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1160000-1170000-347f8349_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1160000-1170000-347f8349_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1160000-1170000-347f8349_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1160000-1170000-347f8349.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1170000-1180000-9dc7d6cd",
+    "start": 1170000,
+    "end": 1180000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1170000-1180000-9dc7d6cd_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1170000-1180000-9dc7d6cd_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1170000-1180000-9dc7d6cd_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1170000-1180000-9dc7d6cd.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1180000-1190000-0c9f18e5",
+    "start": 1180000,
+    "end": 1190000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1180000-1190000-0c9f18e5_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1180000-1190000-0c9f18e5_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1180000-1190000-0c9f18e5_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1180000-1190000-0c9f18e5.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1190000-1200000-4225de8b",
+    "start": 1190000,
+    "end": 1200000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1190000-1200000-4225de8b_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1190000-1200000-4225de8b_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1190000-1200000-4225de8b_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1190000-1200000-4225de8b.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1200000-1210000-1b032e1b",
+    "start": 1200000,
+    "end": 1210000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1200000-1210000-1b032e1b_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1200000-1210000-1b032e1b_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1200000-1210000-1b032e1b_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1200000-1210000-1b032e1b.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1210000-1220000-3ad13c53",
+    "start": 1210000,
+    "end": 1220000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1210000-1220000-3ad13c53_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1210000-1220000-3ad13c53_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1210000-1220000-3ad13c53_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1210000-1220000-3ad13c53.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1220000-1230000-7452c1b0",
+    "start": 1220000,
+    "end": 1230000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1220000-1230000-7452c1b0_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1220000-1230000-7452c1b0_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1220000-1230000-7452c1b0_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1220000-1230000-7452c1b0.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1230000-1240000-0a5ecb2d",
+    "start": 1230000,
+    "end": 1240000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1230000-1240000-0a5ecb2d_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1230000-1240000-0a5ecb2d_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1230000-1240000-0a5ecb2d_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1230000-1240000-0a5ecb2d.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1240000-1250000-e99f812a",
+    "start": 1240000,
+    "end": 1250000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1240000-1250000-e99f812a_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1240000-1250000-e99f812a_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1240000-1250000-e99f812a_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1240000-1250000-e99f812a.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1250000-1260000-280e0173",
+    "start": 1250000,
+    "end": 1260000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1250000-1260000-280e0173_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1250000-1260000-280e0173_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1250000-1260000-280e0173_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1250000-1260000-280e0173.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1260000-1270000-77bdf7ca",
+    "start": 1260000,
+    "end": 1270000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1260000-1270000-77bdf7ca_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1260000-1270000-77bdf7ca_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1260000-1270000-77bdf7ca_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1260000-1270000-77bdf7ca.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1270000-1280000-fd9c3282",
+    "start": 1270000,
+    "end": 1280000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1270000-1280000-fd9c3282_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1270000-1280000-fd9c3282_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1270000-1280000-fd9c3282_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1270000-1280000-fd9c3282.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1280000-1290000-f66ad09e",
+    "start": 1280000,
+    "end": 1290000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1280000-1290000-f66ad09e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1280000-1290000-f66ad09e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1280000-1290000-f66ad09e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1280000-1290000-f66ad09e.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1290000-1300000-c92d55aa",
+    "start": 1290000,
+    "end": 1300000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1290000-1300000-c92d55aa_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1290000-1300000-c92d55aa_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1290000-1300000-c92d55aa_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1290000-1300000-c92d55aa.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1300000-1310000-b72a95e5",
+    "start": 1300000,
+    "end": 1310000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1300000-1310000-b72a95e5_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1300000-1310000-b72a95e5_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1300000-1310000-b72a95e5_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1300000-1310000-b72a95e5.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1310000-1320000-dc412048",
+    "start": 1310000,
+    "end": 1320000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1310000-1320000-dc412048_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1310000-1320000-dc412048_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1310000-1320000-dc412048_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1310000-1320000-dc412048.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1320000-1330000-bf62a4b6",
+    "start": 1320000,
+    "end": 1330000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1320000-1330000-bf62a4b6_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1320000-1330000-bf62a4b6_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1320000-1330000-bf62a4b6_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1320000-1330000-bf62a4b6.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1330000-1340000-6591534c",
+    "start": 1330000,
+    "end": 1340000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1330000-1340000-6591534c_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1330000-1340000-6591534c_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1330000-1340000-6591534c_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1330000-1340000-6591534c.ebp"
+    }
+  },
+  {
+    "id": "22319-7-1340000-1350000-8f089b52",
+    "start": 1340000,
+    "end": 1350000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1340000-1350000-8f089b52_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1340000-1350000-8f089b52_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1340000-1350000-8f089b52_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004620@main/tokyo_ghoul/ep_7/22319-7-1340000-1350000-8f089b52.ebp"
+    }
+  }
+]
