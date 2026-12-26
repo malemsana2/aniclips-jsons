@@ -1834,5 +1834,41 @@
       "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1520000-1530000-11f83a7b_hover.bin",
       "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1520000-1530000-11f83a7b.ebp"
     }
+  },
+  {
+    "id": "22319-1-1530000-1540000-1c4d225f",
+    "start": 1530000,
+    "end": 1540000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1530000-1540000-1c4d225f_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1530000-1540000-1c4d225f_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1530000-1540000-1c4d225f_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1530000-1540000-1c4d225f.ebp"
+    }
+  },
+  {
+    "id": "22319-1-1540000-1550000-51217437",
+    "start": 1540000,
+    "end": 1550000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1540000-1550000-51217437_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1540000-1550000-51217437_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1540000-1550000-51217437_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1540000-1550000-51217437.ebp"
+    }
+  },
+  {
+    "id": "22319-1-1550000-1560000-8b12a35b",
+    "start": 1550000,
+    "end": 1560000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1550000-1560000-8b12a35b_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1550000-1560000-8b12a35b_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1550000-1560000-8b12a35b_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004608@main/tokyo_ghoul/ep_1/22319-1-1550000-1560000-8b12a35b.ebp"
+    }
   }
 ]
