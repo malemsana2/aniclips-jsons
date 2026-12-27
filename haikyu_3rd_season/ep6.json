@@ -1726,5 +1726,17 @@
       "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004641@main/haikyu_3rd_season/ep_6/32935-6-1430000-1440000-86eb90b4_hover.bin",
       "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004641@main/haikyu_3rd_season/ep_6/32935-6-1430000-1440000-86eb90b4.ebp"
     }
+  },
+  {
+    "id": "32935-6-1440000-1450000-426bccc4",
+    "start": 1440000,
+    "end": 1450000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004641@main/haikyu_3rd_season/ep_6/32935-6-1440000-1450000-426bccc4_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004641@main/haikyu_3rd_season/ep_6/32935-6-1440000-1450000-426bccc4_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004641@main/haikyu_3rd_season/ep_6/32935-6-1440000-1450000-426bccc4_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004641@main/haikyu_3rd_season/ep_6/32935-6-1440000-1450000-426bccc4.ebp"
+    }
   }
 ]
