@@ -9,9 +9,9 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 1941,
-  "download_count": 2955,
-  "is_featured": true,
+  "visit_count": 2133,
+  "download_count": 3015,
+  "is_featured": false,
   "updated_at": "2026-07-30T11:59:05.818Z",
   "cold_backup": [],
   "background_url": null,
@@ -23,6 +23,7 @@
   "categories": [
     "action-shonen"
   ],
+  "featured_order": null,
   "name": "bleach_thousand_year_blood_war_the_conflict",
   "episodes": [
     {
