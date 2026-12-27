@@ -9,8 +9,8 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 2,
-  "visit_count": 35,
-  "download_count": 4,
+  "visit_count": 93,
+  "download_count": 50,
   "is_featured": true,
   "updated_at": "2026-12-27T04:47:04.582Z",
   "cold_backup": [],
@@ -27,7 +27,7 @@
     "action-shonen",
     "dark-horror-psychological"
   ],
-  "featured_order": 0,
+  "featured_order": 5,
   "name": "tokyo_ghoul",
   "episodes": [
     {
