@@ -1726,5 +1726,29 @@
       "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1430000-1440000-2cf8f9a9_hover.bin",
       "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1430000-1440000-2cf8f9a9.ebp"
     }
+  },
+  {
+    "id": "32935-3-1440000-1450000-fdcb0b6b",
+    "start": 1440000,
+    "end": 1450000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1440000-1450000-fdcb0b6b_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1440000-1450000-fdcb0b6b_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1440000-1450000-fdcb0b6b_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1440000-1450000-fdcb0b6b.ebp"
+    }
+  },
+  {
+    "id": "32935-3-1450000-1460000-312a6b62",
+    "start": 1450000,
+    "end": 1460000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1450000-1460000-312a6b62_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1450000-1460000-312a6b62_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1450000-1460000-312a6b62_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004635@main/haikyu_3rd_season/ep_3/32935-3-1450000-1460000-312a6b62.ebp"
+    }
   }
 ]
