@@ -9,9 +9,9 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 2143,
-  "download_count": 3016,
-  "is_featured": true,
+  "visit_count": 2203,
+  "download_count": 3072,
+  "is_featured": false,
   "updated_at": "2026-12-27T04:53:10.665Z",
   "cold_backup": [],
   "background_url": "https://images.static-bluray.com/reviews/35061_1.jpg",
@@ -23,7 +23,7 @@
   "categories": [
     "action-shonen"
   ],
-  "featured_order": 4,
+  "featured_order": null,
   "name": "bleach_thousand_year_blood_war_the_conflict",
   "episodes": [
     {
