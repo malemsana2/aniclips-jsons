@@ -1726,5 +1726,17 @@
       "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004647@main/haikyu_3rd_season/ep_9/32935-9-1430000-1440000-c9ff1b43_hover.bin",
       "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004647@main/haikyu_3rd_season/ep_9/32935-9-1430000-1440000-c9ff1b43.ebp"
     }
+  },
+  {
+    "id": "32935-9-1440000-1450000-a39bd34e",
+    "start": 1440000,
+    "end": 1450000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004647@main/haikyu_3rd_season/ep_9/32935-9-1440000-1450000-a39bd34e_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004647@main/haikyu_3rd_season/ep_9/32935-9-1440000-1450000-a39bd34e_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004647@main/haikyu_3rd_season/ep_9/32935-9-1440000-1450000-a39bd34e_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004647@main/haikyu_3rd_season/ep_9/32935-9-1440000-1450000-a39bd34e.ebp"
+    }
   }
 ]
