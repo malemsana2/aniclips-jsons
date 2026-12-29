@@ -9,8 +9,8 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 3,
-  "visit_count": 1198,
-  "download_count": 1064,
+  "visit_count": 1480,
+  "download_count": 1269,
   "is_featured": false,
   "updated_at": "2026-12-20T08:25:24.732Z",
   "cold_backup": [],
@@ -26,6 +26,7 @@
     "scifi-mecha",
     "dark-horror-psychological"
   ],
+  "featured_order": null,
   "name": "fool_night",
   "episodes": [
     {
