@@ -1,0 +1,98 @@
+{
+  "id": 343,
+  "slug": "marriagetoxin",
+  "title": "MARRIAGETOXIN",
+  "title_english": "MARRIAGETOXIN",
+  "title_japanese": "MARRIAGETOXIN",
+  "mal_id": 62601,
+  "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199547-LAaG3cmKCGhr.jpg",
+  "description": "",
+  "status": "PROCESSING",
+  "priority": 0,
+  "visit_count": 0,
+  "download_count": 0,
+  "is_featured": false,
+  "updated_at": "2026-12-29T03:59:09.227Z",
+  "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "categories": [
+    "action-shonen",
+    "romance-drama",
+    "comedy-slice-of-life"
+  ],
+  "featured_order": null,
+  "name": "marriagetoxin",
+  "episodes": [
+    {
+      "id": 3349,
+      "number": 1,
+      "title": "Episode 1"
+    },
+    {
+      "id": 3350,
+      "number": 2,
+      "title": "Episode 2"
+    },
+    {
+      "id": 3351,
+      "number": 3,
+      "title": "Episode 3"
+    },
+    {
+      "id": 3352,
+      "number": 4,
+      "title": "Episode 4"
+    },
+    {
+      "id": 3353,
+      "number": 5,
+      "title": "Episode 5"
+    },
+    {
+      "id": 3354,
+      "number": 6,
+      "title": "Episode 6"
+    },
+    {
+      "id": 3355,
+      "number": 7,
+      "title": "Episode 7"
+    },
+    {
+      "id": 3356,
+      "number": 8,
+      "title": "Episode 8"
+    },
+    {
+      "id": 3357,
+      "number": 9,
+      "title": "Episode 9"
+    },
+    {
+      "id": 3358,
+      "number": 10,
+      "title": "Episode 10"
+    },
+    {
+      "id": 3359,
+      "number": 11,
+      "title": "Episode 11"
+    },
+    {
+      "id": 3360,
+      "number": 12,
+      "title": "Episode 12"
+    },
+    {
+      "id": 3361,
+      "number": 13,
+      "title": "Episode 13"
+    }
+  ]
+}
