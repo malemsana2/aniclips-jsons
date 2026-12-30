@@ -5,16 +5,16 @@
   "title_english": "MARRIAGETOXIN",
   "title_japanese": "MARRIAGETOXIN",
   "mal_id": 62601,
-  "poster_url": "https://m.media-amazon.com/images/I/81w2qSy9kbL._AC_UF1000,1000_QL80_.jpg",
+  "poster_url": "https://i.ibb.co/jvw4jXQr/marriagetoxin-poster.webp",
   "description": "",
   "status": "PUBLISHED",
   "priority": 1,
   "visit_count": 41,
   "download_count": 44,
   "is_featured": true,
-  "updated_at": "2026-12-30T04:45:24.611Z",
+  "updated_at": "2026-12-30T04:57:43.452Z",
   "cold_backup": [],
-  "background_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/MarriageToxin000003.503.jpg",
+  "background_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/marriage-toxin-season-2.jpg?w=1600&h=1200&fit=crop",
   "genres": [
     "Action",
     "Comedy",
@@ -26,7 +26,7 @@
     "romance-drama",
     "comedy-slice-of-life"
   ],
-  "featured_order": null,
+  "featured_order": 0,
   "name": "marriagetoxin",
   "episodes": [
     {
