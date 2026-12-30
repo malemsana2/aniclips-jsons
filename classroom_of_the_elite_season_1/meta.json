@@ -1,0 +1,88 @@
+{
+  "id": 382,
+  "slug": "classroom_of_the_elite_season_1",
+  "title": "Classroom of the Elite Season 1",
+  "title_english": "Classroom of the Elite Season 1",
+  "title_japanese": "Classroom of the Elite Season 1",
+  "mal_id": 5375,
+  "poster_url": "https://i.pinimg.com/originals/89/14/cb/8914cb99bfd643eaff6998878121e786.jpg",
+  "description": "",
+  "status": "PROCESSING",
+  "priority": 0,
+  "visit_count": 0,
+  "download_count": 0,
+  "is_featured": false,
+  "updated_at": "2026-12-30T10:42:12.822Z",
+  "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Comedy"
+  ],
+  "categories": [
+    "comedy-slice-of-life"
+  ],
+  "featured_order": null,
+  "name": "classroom_of_the_elite_season_1",
+  "episodes": [
+    {
+      "id": 3419,
+      "number": 1,
+      "title": "Episode 1"
+    },
+    {
+      "id": 3420,
+      "number": 2,
+      "title": "Episode 2"
+    },
+    {
+      "id": 3421,
+      "number": 3,
+      "title": "Episode 3"
+    },
+    {
+      "id": 3422,
+      "number": 4,
+      "title": "Episode 4"
+    },
+    {
+      "id": 3423,
+      "number": 5,
+      "title": "Episode 5"
+    },
+    {
+      "id": 3424,
+      "number": 6,
+      "title": "Episode 6"
+    },
+    {
+      "id": 3425,
+      "number": 7,
+      "title": "Episode 7"
+    },
+    {
+      "id": 3426,
+      "number": 8,
+      "title": "Episode 8"
+    },
+    {
+      "id": 3427,
+      "number": 9,
+      "title": "Episode 9"
+    },
+    {
+      "id": 3428,
+      "number": 10,
+      "title": "Episode 10"
+    },
+    {
+      "id": 3429,
+      "number": 11,
+      "title": "Episode 11"
+    },
+    {
+      "id": 3430,
+      "number": 12,
+      "title": "Episode 12"
+    }
+  ]
+}
