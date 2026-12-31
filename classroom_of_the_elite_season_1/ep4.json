@@ -936,6 +936,30 @@
     }
   },
   {
+    "id": "5375-4-780000-790000-aea332f9",
+    "start": 780000,
+    "end": 790000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004697@main/classroom_of_the_elite_season_1/ep_4/5375-4-780000-790000-aea332f9_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004697@main/classroom_of_the_elite_season_1/ep_4/5375-4-780000-790000-aea332f9_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004697@main/classroom_of_the_elite_season_1/ep_4/5375-4-780000-790000-aea332f9_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004697@main/classroom_of_the_elite_season_1/ep_4/5375-4-780000-790000-aea332f9.ebp"
+    }
+  },
+  {
+    "id": "5375-4-790000-800000-80859556",
+    "start": 790000,
+    "end": 800000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004697@main/classroom_of_the_elite_season_1/ep_4/5375-4-790000-800000-80859556_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004697@main/classroom_of_the_elite_season_1/ep_4/5375-4-790000-800000-80859556_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004697@main/classroom_of_the_elite_season_1/ep_4/5375-4-790000-800000-80859556_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004697@main/classroom_of_the_elite_season_1/ep_4/5375-4-790000-800000-80859556.ebp"
+    }
+  },
+  {
     "id": "5375-4-800000-810000-c529161b",
     "start": 800000,
     "end": 810000,
