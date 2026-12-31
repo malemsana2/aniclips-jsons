@@ -9,9 +9,9 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 3,
-  "visit_count": 545,
-  "download_count": 257,
-  "is_featured": true,
+  "visit_count": 755,
+  "download_count": 397,
+  "is_featured": false,
   "updated_at": "2026-12-27T04:49:47.290Z",
   "cold_backup": [],
   "background_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
@@ -24,7 +24,7 @@
     "action-shonen",
     "dark-horror-psychological"
   ],
-  "featured_order": 1,
+  "featured_order": null,
   "name": "vinland_saga_season_2",
   "episodes": [
     {
