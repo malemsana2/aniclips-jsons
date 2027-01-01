@@ -9,17 +9,20 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 1890,
-  "download_count": 10627,
+  "visit_count": 3039,
+  "download_count": 12140,
   "is_featured": false,
   "updated_at": "2026-07-17T17:32:23.467Z",
   "cold_backup": [],
-  "background_url": null,
-  "genres": [],
+  "background_url": "https://i.ibb.co/nMcdH9Qd/a-silent-voice-bg.webp",
+  "genres": [
+    "Hentai"
+  ],
   "categories": [
     "romance-drama",
     "movies-films"
   ],
+  "featured_order": null,
   "name": "a_silent_voice",
   "episodes": [
     {
