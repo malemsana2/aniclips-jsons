@@ -9,11 +9,21 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 520,
-  "download_count": 573,
+  "visit_count": 786,
+  "download_count": 2087,
   "is_featured": false,
-  "updated_at": "2026-05-05T07:40:46.811002",
+  "updated_at": "2026-05-05T07:40:46.811Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/84bV3Psv/sakamoto-days-part-2-bg.webp",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "categories": [
+    "action-shonen",
+    "comedy-slice-of-life"
+  ],
+  "featured_order": null,
   "name": "sakamoto_days_part_2",
   "episodes": [
     {
