@@ -9,11 +9,24 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 1,
-  "visit_count": 796,
-  "download_count": 587,
+  "visit_count": 1059,
+  "download_count": 1459,
   "is_featured": false,
-  "updated_at": "2026-06-15T05:26:47.075942",
+  "updated_at": "2026-06-15T05:26:47.075Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/Z67jPxzj/erased-bg.webp",
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Supernatural",
+    "Thriller"
+  ],
+  "categories": [
+    "romance-drama",
+    "dark-horror-psychological"
+  ],
+  "featured_order": null,
   "name": "erased",
   "episodes": [
     {
