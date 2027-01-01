@@ -9,11 +9,21 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 591,
-  "download_count": 686,
+  "visit_count": 819,
+  "download_count": 2189,
   "is_featured": false,
-  "updated_at": "2026-05-04T04:27:48.613071",
+  "updated_at": "2026-05-04T04:27:48.613Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/JWgtNrJt/sakamoto-days-bg.webp",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "categories": [
+    "action-shonen",
+    "comedy-slice-of-life"
+  ],
+  "featured_order": null,
   "name": "sakamoto_days",
   "episodes": [
     {
