@@ -1,0 +1,82 @@
+{
+  "id": 383,
+  "slug": "konosuba_god_s_blessing_on_this_wonderful_world_",
+  "title": "KONOSUBA -God's blessing on this wonderful world!",
+  "title_english": "KONOSUBA -God's blessing on this wonderful world!",
+  "title_japanese": "Kono Subarashii Sekai ni Shukufuku wo!",
+  "mal_id": 30831,
+  "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21202-mPOr80AEjUcZ.png",
+  "description": "",
+  "status": "PROCESSING",
+  "priority": 0,
+  "visit_count": 2,
+  "download_count": 0,
+  "is_featured": false,
+  "updated_at": "2026-12-31T07:40:57.571Z",
+  "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy"
+  ],
+  "categories": [
+    "comedy-slice-of-life",
+    "fantasy-isekai"
+  ],
+  "featured_order": null,
+  "name": "konosuba_god_s_blessing_on_this_wonderful_world_",
+  "episodes": [
+    {
+      "id": 3431,
+      "number": 1,
+      "title": "Episode 1"
+    },
+    {
+      "id": 3432,
+      "number": 2,
+      "title": "Episode 2"
+    },
+    {
+      "id": 3433,
+      "number": 3,
+      "title": "Episode 3"
+    },
+    {
+      "id": 3434,
+      "number": 4,
+      "title": "Episode 4"
+    },
+    {
+      "id": 3435,
+      "number": 5,
+      "title": "Episode 5"
+    },
+    {
+      "id": 3436,
+      "number": 6,
+      "title": "Episode 6"
+    },
+    {
+      "id": 3437,
+      "number": 7,
+      "title": "Episode 7"
+    },
+    {
+      "id": 3438,
+      "number": 8,
+      "title": "Episode 8"
+    },
+    {
+      "id": 3439,
+      "number": 9,
+      "title": "Episode 9"
+    },
+    {
+      "id": 3440,
+      "number": 10,
+      "title": "Episode 10"
+    }
+  ]
+}
