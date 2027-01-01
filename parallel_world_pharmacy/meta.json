@@ -9,11 +9,20 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 191,
-  "download_count": 82,
+  "visit_count": 241,
+  "download_count": 151,
   "is_featured": false,
-  "updated_at": "2026-04-27T10:31:28.278204",
+  "updated_at": "2026-04-27T10:31:28.278Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/M5yNb07n/parallel-world-pharmacy-bg.webp",
+  "genres": [
+    "Fantasy"
+  ],
+  "categories": [
+    "comedy-slice-of-life",
+    "fantasy-isekai"
+  ],
+  "featured_order": null,
   "name": "parallel_world_pharmacy",
   "episodes": [
     {
