@@ -9,11 +9,22 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 4265,
-  "download_count": 5656,
+  "visit_count": 5584,
+  "download_count": 13695,
   "is_featured": false,
-  "updated_at": "2026-05-04T01:48:09.777660",
+  "updated_at": "2026-05-04T01:48:09.777Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/RGgT5ZVD/solo-leveling-bg.webp",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+  ],
+  "categories": [
+    "action-shonen",
+    "fantasy-isekai"
+  ],
+  "featured_order": null,
   "name": "solo_leveling",
   "episodes": [
     {
