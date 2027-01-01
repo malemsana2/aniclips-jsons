@@ -1,0 +1,154 @@
+{
+  "id": 228,
+  "slug": "my_hero_academia_season_6",
+  "title": "My Hero Academia Season 6",
+  "title_english": "My Hero Academia Season 6",
+  "title_japanese": "Boku no Hero Academia 6",
+  "mal_id": 49918,
+  "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx139630-3v4gxWtNZxLV.jpg",
+  "description": "",
+  "status": "PAUSED",
+  "priority": 4,
+  "visit_count": 1452,
+  "download_count": 0,
+  "is_featured": false,
+  "updated_at": "2026-07-07T01:05:20.791Z",
+  "cold_backup": [],
+  "background_url": null,
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "categories": [
+    "action-shonen"
+  ],
+  "featured_order": null,
+  "name": "my_hero_academia_season_6",
+  "episodes": [
+    {
+      "id": 2738,
+      "number": 1,
+      "title": "Episode 1"
+    },
+    {
+      "id": 2739,
+      "number": 2,
+      "title": "Episode 2"
+    },
+    {
+      "id": 2740,
+      "number": 3,
+      "title": "Episode 3"
+    },
+    {
+      "id": 2741,
+      "number": 4,
+      "title": "Episode 4"
+    },
+    {
+      "id": 2742,
+      "number": 5,
+      "title": "Episode 5"
+    },
+    {
+      "id": 2743,
+      "number": 6,
+      "title": "Episode 6"
+    },
+    {
+      "id": 2744,
+      "number": 7,
+      "title": "Episode 7"
+    },
+    {
+      "id": 2745,
+      "number": 8,
+      "title": "Episode 8"
+    },
+    {
+      "id": 2746,
+      "number": 9,
+      "title": "Episode 9"
+    },
+    {
+      "id": 2747,
+      "number": 10,
+      "title": "Episode 10"
+    },
+    {
+      "id": 2748,
+      "number": 11,
+      "title": "Episode 11"
+    },
+    {
+      "id": 2749,
+      "number": 12,
+      "title": "Episode 12"
+    },
+    {
+      "id": 2750,
+      "number": 13,
+      "title": "Episode 13"
+    },
+    {
+      "id": 2751,
+      "number": 14,
+      "title": "Episode 14"
+    },
+    {
+      "id": 2752,
+      "number": 15,
+      "title": "Episode 15"
+    },
+    {
+      "id": 2753,
+      "number": 16,
+      "title": "Episode 16"
+    },
+    {
+      "id": 2754,
+      "number": 17,
+      "title": "Episode 17"
+    },
+    {
+      "id": 2755,
+      "number": 18,
+      "title": "Episode 18"
+    },
+    {
+      "id": 2756,
+      "number": 19,
+      "title": "Episode 19"
+    },
+    {
+      "id": 2757,
+      "number": 20,
+      "title": "Episode 20"
+    },
+    {
+      "id": 2758,
+      "number": 21,
+      "title": "Episode 21"
+    },
+    {
+      "id": 2759,
+      "number": 22,
+      "title": "Episode 22"
+    },
+    {
+      "id": 2760,
+      "number": 23,
+      "title": "Episode 23"
+    },
+    {
+      "id": 2761,
+      "number": 24,
+      "title": "Episode 24"
+    },
+    {
+      "id": 2762,
+      "number": 25,
+      "title": "Episode 25"
+    }
+  ]
+}
