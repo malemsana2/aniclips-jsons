@@ -9,11 +9,26 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 3,
-  "visit_count": 12,
-  "download_count": 0,
+  "visit_count": 1219,
+  "download_count": 1113,
   "is_featured": false,
   "updated_at": "2026-11-22T06:08:58.567Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/Kpf27m9q/rascal-does-not-dream-of-bunny-girl-senpai-bg.webp",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Romance",
+    "Supernatural"
+  ],
+  "categories": [
+    "romance-drama",
+    "comedy-slice-of-life",
+    "dark-horror-psychological"
+  ],
+  "featured_order": null,
   "name": "rascal_does_not_dream_of_bunny_girl_senpai",
   "episodes": [
     {
