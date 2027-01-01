@@ -9,11 +9,22 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 9097,
-  "download_count": 12720,
+  "visit_count": 12933,
+  "download_count": 34462,
   "is_featured": false,
-  "updated_at": "2026-05-05T08:56:32.755880",
+  "updated_at": "2026-05-05T08:56:32.755Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/gb1cLcrv/solo-leveling-season-2-arise-from-the-shadow-bg.webp",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+  ],
+  "categories": [
+    "action-shonen",
+    "fantasy-isekai"
+  ],
+  "featured_order": null,
   "name": "solo_leveling_season_2_arise_from_the_shadow_",
   "episodes": [
     {
