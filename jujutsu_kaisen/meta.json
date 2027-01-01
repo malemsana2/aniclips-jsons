@@ -9,11 +9,22 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 15743,
-  "download_count": 17998,
+  "visit_count": 23629,
+  "download_count": 51798,
   "is_featured": false,
-  "updated_at": "2026-05-07T08:46:03.277646",
+  "updated_at": "2026-05-07T08:46:03.277Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/N2z1fVBR/jujutsu-kaisen-bg.webp",
+  "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+  ],
+  "categories": [
+    "action-shonen",
+    "fantasy-isekai"
+  ],
+  "featured_order": null,
   "name": "jujutsu_kaisen",
   "episodes": [
     {
