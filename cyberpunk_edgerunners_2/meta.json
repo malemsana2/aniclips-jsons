@@ -9,8 +9,8 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 962,
-  "download_count": 595,
+  "visit_count": 1272,
+  "download_count": 798,
   "is_featured": false,
   "updated_at": "2026-12-07T04:10:36.588Z",
   "cold_backup": [],
@@ -25,6 +25,7 @@
     "romance-drama",
     "scifi-mecha"
   ],
+  "featured_order": null,
   "name": "cyberpunk_edgerunners_2",
   "episodes": [
     {
