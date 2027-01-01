@@ -9,10 +9,10 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 7550,
-  "download_count": 12740,
+  "visit_count": 10414,
+  "download_count": 30077,
   "is_featured": false,
-  "updated_at": "2026-05-05T03:42:25.694410",
+  "updated_at": "2026-05-05T03:42:25.694Z",
   "cold_backup": [
     {
       "part": 1,
@@ -123,6 +123,17 @@
       "message_id": 10159
     }
   ],
+  "background_url": "https://i.ibb.co/Rpdyx1MV/the-fragrant-flower-blooms-with-dignity-bg.webp",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "categories": [
+    "romance-drama",
+    "comedy-slice-of-life"
+  ],
+  "featured_order": null,
   "name": "the_fragrant_flower_blooms_with_dignity",
   "episodes": [
     {
