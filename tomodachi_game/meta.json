@@ -9,11 +9,23 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 1,
-  "visit_count": 388,
-  "download_count": 421,
+  "visit_count": 492,
+  "download_count": 888,
   "is_featured": false,
-  "updated_at": "2026-05-02T05:18:26.984968",
+  "updated_at": "2026-05-02T05:18:26.984Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/hF2v0S6k/tomodachi-game-bg.webp",
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Thriller"
+  ],
+  "categories": [
+    "romance-drama",
+    "dark-horror-psychological"
+  ],
+  "featured_order": null,
   "name": "tomodachi_game",
   "episodes": [
     {
