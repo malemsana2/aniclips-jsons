@@ -11,7 +11,7 @@
   "priority": 4,
   "visit_count": 3,
   "download_count": 0,
-  "is_featured": false,
+  "is_featured": true,
   "updated_at": "2027-01-01T13:14:45.502Z",
   "cold_backup": [],
   "background_url": null,
@@ -25,7 +25,7 @@
     "comedy-slice-of-life",
     "fantasy-isekai"
   ],
-  "featured_order": null,
+  "featured_order": 5,
   "name": "konosuba_god_s_blessing_on_this_wonderful_world_",
   "episodes": [
     {
