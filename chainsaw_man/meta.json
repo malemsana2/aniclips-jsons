@@ -9,11 +9,24 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 6383,
-  "download_count": 5558,
-  "is_featured": true,
-  "updated_at": "2026-05-07T12:44:45.807236",
+  "visit_count": 8263,
+  "download_count": 14292,
+  "is_featured": false,
+  "updated_at": "2026-12-11T13:00:19.145Z",
   "cold_backup": [],
+  "background_url": "https://i.ibb.co/1YKdNhpw/chainsaw-man-bg.webp",
+  "genres": [
+    "Action",
+    "Drama",
+    "Horror",
+    "Supernatural"
+  ],
+  "categories": [
+    "action-shonen",
+    "romance-drama",
+    "dark-horror-psychological"
+  ],
+  "featured_order": null,
   "name": "chainsaw_man",
   "episodes": [
     {
