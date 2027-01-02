@@ -1536,6 +1536,18 @@
     }
   },
   {
+    "id": "49918-10-1280000-1290000-22bebc06",
+    "start": 1280000,
+    "end": 1290000,
+    "duration": 10000,
+    "sources": {
+      "hq": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004754@main/my_hero_academia_season_6/ep_10/49918-10-1280000-1290000-22bebc06_hq.bin",
+      "preview": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004754@main/my_hero_academia_season_6/ep_10/49918-10-1280000-1290000-22bebc06_prev.bin",
+      "hover": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004754@main/my_hero_academia_season_6/ep_10/49918-10-1280000-1290000-22bebc06_hover.bin",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/malemsana2/aniclip-v4-storage-004754@main/my_hero_academia_season_6/ep_10/49918-10-1280000-1290000-22bebc06.ebp"
+    }
+  },
+  {
     "id": "49918-10-1290000-1300000-3287c75a",
     "start": 1290000,
     "end": 1300000,
