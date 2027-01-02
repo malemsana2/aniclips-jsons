@@ -9,19 +9,19 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 16,
-  "download_count": 0,
+  "visit_count": 248,
+  "download_count": 131,
   "is_featured": true,
   "updated_at": "2026-12-31T07:41:34.572Z",
   "cold_backup": [],
-  "background_url": null,
+  "background_url": "https://i.ibb.co/twWtFS2F/classroom-of-the-elite-season-1-bg.webp",
   "genres": [
     "Comedy"
   ],
   "categories": [
     "comedy-slice-of-life"
   ],
-  "featured_order": 5,
+  "featured_order": 0,
   "name": "classroom_of_the_elite_season_1",
   "episodes": [
     {
