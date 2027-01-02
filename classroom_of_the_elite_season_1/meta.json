@@ -9,8 +9,8 @@
   "description": "",
   "status": "PUBLISHED",
   "priority": 0,
-  "visit_count": 248,
-  "download_count": 131,
+  "visit_count": 308,
+  "download_count": 172,
   "is_featured": true,
   "updated_at": "2026-12-31T07:41:34.572Z",
   "cold_backup": [],
@@ -19,7 +19,8 @@
     "Comedy"
   ],
   "categories": [
-    "comedy-slice-of-life"
+    "romance-drama",
+    "dark-horror-psychological"
   ],
   "featured_order": 0,
   "name": "classroom_of_the_elite_season_1",
